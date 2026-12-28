@@ -61,8 +61,10 @@ function jsonError(
 
 // GET /api/album-cover?artist=artist-name
 export const onRequestGet: PagesFunction<Env> = async ({ request, env }) => {
-  if (!env.API_KEY) console.error("API_KEY is not set, rejecting all requests");
-  if (!(await isAuthorized(request, env.API_KEY))) {
+  // A key pasted into the dashboard can end in an invisible line break.
+  const apiKey = env.API_KEY?.trim();
+  if (!apiKey) console.error("API_KEY is not set, rejecting all requests");
+  if (!(await isAuthorized(request, apiKey))) {
     return jsonError("Unauthorized", 401);
   }
 

@@ -57,7 +57,7 @@ Store the production key in a password manager as well: Cloudflare never shows a
 npx wrangler login    # once
 
 # Copies a new key to the clipboard without showing it (macOS).
-openssl rand -hex 32 | pbcopy
+openssl rand -hex 32 | tr -d '\n' | pbcopy
 
 # Paste the key when asked.
 npx wrangler pages secret put API_KEY --project-name sonic-api --env production

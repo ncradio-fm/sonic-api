@@ -55,6 +55,12 @@ describe("GET /api/album-cover", () => {
     expect(bucket.get).not.toHaveBeenCalled();
   });
 
+  it("ignores a line break around the stored key", async () => {
+    const headers = { "x-api-key": KEY };
+    expect((await call("?artist=adele", headers, `${KEY}\n`)).status).toBe(200);
+    expect((await call("?artist=adele", { "x-api-key": "" }, "\n")).status).toBe(401);
+  });
+
   it("requires an artist", async () => {
     expect((await call("")).status).toBe(400);
     expect((await call("?artist=%20")).status).toBe(400);
