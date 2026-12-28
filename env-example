@@ -1,3 +1,3 @@
-// Single key to protect the API
-API_KEY=your_secret_api_key_here
-COVERS_FILE=artists-covers.json
+# Copy to .env for local development. Never commit the real key.
+# See docs/api-key.md for how to create one.
+API_KEY=

@@ -157,7 +157,11 @@
       "coverFile": "bleachers.webp"
     },
     {
-      "name": "blink 182",
+      "name": "blur",
+      "coverFile": "blur.webp"
+    },
+    {
+      "name": "blink-182",
       "coverFile": "blink-182.webp"
     },
     {
@@ -173,16 +177,16 @@
       "coverFile": "blossoms.webp"
     },
     {
-      "name": "blur",
-      "coverFile": "blur.webp"
-    },
-    {
       "name": "bob dylan",
       "coverFile": "bob-dylan.webp"
     },
     {
       "name": "bon jovi",
       "coverFile": "bon-jovi.webp"
+    },
+    {
+      "name": "boomtown rats",
+      "coverFile": "boomtown-rats.webp"
     },
     {
       "name": "boston",
@@ -201,8 +205,8 @@
       "coverFile": "brian-may.webp"
     },
     {
-      "name": "bruce hornsby & range",
-      "coverFile": "bruce-hornsby-&-range.webp"
+      "name": "bruce hornsby range",
+      "coverFile": "bruce-hornsby-range.webp"
     },
     {
       "name": "bruce springsteen",
@@ -473,7 +477,7 @@
       "coverFile": "faith-no-more.webp"
     },
     {
-      "name": "family of year",
+      "name": "family of the year",
       "coverFile": "family-of-year.webp"
     },
     {
@@ -609,8 +613,8 @@
       "coverFile": "greta-van-fleet.webp"
     },
     {
-      "name": "guns n' roses",
-      "coverFile": "guns-n'-roses.webp"
+      "name": "guns n roses",
+      "coverFile": "guns-n-roses.webp"
     },
     {
       "name": "gwen stefani",
@@ -621,7 +625,7 @@
       "coverFile": "haim.webp"
     },
     {
-      "name": "hard fi",
+      "name": "hard-fi",
       "coverFile": "hard-fi.webp"
     },
     {
@@ -895,6 +899,9 @@
     {
       "name": "moby",
       "coverFile": "moby.webp"
+    },    {
+      "name": "modest mouse",
+      "coverFile": "modest-mouse.webp"
     },
     {
       "name": "morrissey",
@@ -965,6 +972,10 @@
       "coverFile": "of-monsters-and-men.webp"
     },
     {
+      "name": "offspring",
+      "coverFile": "offspring.webp"
+    },
+    {
       "name": "one night only",
       "coverFile": "one-night-only.webp"
     },
@@ -1027,6 +1038,10 @@
     {
       "name": "phoenix",
       "coverFile": "phoenix.webp"
+    },
+    {
+      "name": "pixies",
+      "coverFile": "pixies.webp"
     },
     {
       "name": "pierces",

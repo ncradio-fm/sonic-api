@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SONIC API Manual</title>
+    <meta name="description" content="Welcome to the SONIC API manual page" />
+    <link rel="icon" href="/favicon.ico" />
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        line-height: 1.5;
+        color: #333;
+        background-color: #f4f4f4;
+      }
+      header,
+      footer {
+        padding: 20px;
+        text-align: center;
+        color: white;
+        background-color: #282c34;
+      }
+      footer a {
+        color: inherit;
+      }
+      main {
+        box-sizing: border-box;
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 20px;
+        background-color: white;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+      pre {
+        overflow-x: auto;
+        padding: 12px;
+        background-color: #f4f4f4;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img src="/favicon.ico" alt="SONIC API Logo" width="48" height="48" />
+      <h1>SONIC API Manual</h1>
+      <p>Welcome to the SONIC API manual page</p>
+    </header>
+    <main>
+      <p>
+        Welcome to <strong>SONIC API</strong>, a simple and efficient API
+        service that returns an album cover image for a given artist.
+      </p>
+
+      <h2>Request</h2>
+      <pre><code>GET /api/album-cover?artist=&lt;artist-name&gt;</code></pre>
+      <p>
+        Every request needs the <code>x-api-key</code> header. Keep the key on
+        your server: never put it in a web page or an app.
+      </p>
+      <pre><code>curl -H "x-api-key: $API_KEY" \
+  "https://sonic-api.ncradio.fm/api/album-cover?artist=The%20Beatles" \
+  -o cover.webp</code></pre>
+
+      <h2>Artist names</h2>
+      <p>
+        Capital letters, accents, punctuation, spaces and the word “the” are
+        ignored, and “&amp;”, “+” and “and” mean the same. URL-encode the name,
+        so “&amp;” becomes <code>%26</code>.
+      </p>
+
+      <h2>Response</h2>
+      <ul>
+        <li>
+          <strong>200</strong>: the cover, a <code>.webp</code> image.
+        </li>
+        <li>
+          <strong>304</strong>: your cached copy (<code>If-None-Match</code>) is
+          still current.
+        </li>
+        <li><strong>400</strong>: the <code>artist</code> parameter is missing.</li>
+        <li><strong>401</strong>: the API key is missing or incorrect.</li>
+        <li><strong>404</strong>: there is no cover for this artist.</li>
+        <li><strong>500</strong>: the cover could not be loaded.</li>
+      </ul>
+
+      <p>
+        Errors have a JSON body, such as
+        <code>{"error":"Cover not found"}</code>.
+      </p>
+    </main>
+    <footer>
+      <p>
+        Made by <strong>NikitaY</strong>.<br />
+        &copy; 2024-2027, <a href="https://nikitay.com">NikitaY.com</a>
+      </p>
+    </footer>
+  </body>
+</html>

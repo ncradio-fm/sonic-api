@@ -1,0 +1,2 @@
+# The covers used to be part of this site. Keeps old image links working.
+/covers/* https://covers.ncradio.fm/:splat 302

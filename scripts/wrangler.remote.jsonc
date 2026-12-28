@@ -1,0 +1,13 @@
+{
+  // Only for scripts/generate-mapping.mjs: connects to the real bucket.
+  "name": "sonic-api-scripts",
+  "compatibility_date": "2026-12-01",
+  "r2_buckets": [
+    {
+      "binding": "COVERS",
+      "bucket_name": "ncr-covers",
+      "jurisdiction": "eu",
+      "remote": true
+    }
+  ]
+}
